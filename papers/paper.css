@@ -1,0 +1,73 @@
+/* Pages de papiers (papers/<papier>/index.html) : mêmes couleurs que la page d'accueil,
+   en Latin Modern comme les pages de projets. */
+
+@font-face { font-family: "LM Roman"; src: url(../projets/fonts/lm-roman10-regular.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "LM Roman"; src: url(../projets/fonts/lm-roman10-italic.woff2) format("woff2"); font-style: italic; font-display: swap; }
+@font-face { font-family: "LM Roman"; src: url(../projets/fonts/lm-roman10-bold.woff2) format("woff2"); font-weight: bold; font-display: swap; }
+@font-face { font-family: "LM Roman 8"; src: url(../projets/fonts/lm-roman8-regular.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "LM Roman 17"; src: url(../projets/fonts/lm-roman17-regular.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "LM Caps"; src: url(../projets/fonts/lm-romancaps10-regular.woff2) format("woff2"); font-display: swap; }
+
+:root {
+  color-scheme: dark;
+  --bg: #161616;
+  --text: #e6e6e6;
+  --muted: #9a9a9a;
+  --rule: #333333;
+  --link: #78aeed;
+  --col: 760px;
+  --serif: "LM Roman", "Latin Modern Roman", "CMU Serif", "Times New Roman", serif;
+  --petit: "LM Roman 8", var(--serif);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { background: var(--bg); color: var(--text); font: 1.05rem/1.45 var(--serif); }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.bar, .sheet { width: min(var(--col), 100% - 40px); margin-inline: auto; }
+.bar { padding: 14px 0 0; font-family: var(--petit); font-size: .84rem; }
+.sheet { padding: 36px 0 72px; }
+
+/* En-tête */
+.titre { text-align: center; }
+.venue {
+  display: inline-block; margin-bottom: 12px; padding: 1px 8px;
+  border: 1px solid currentColor; border-radius: 3px; color: var(--link);
+  font-family: "LM Caps", var(--serif); font-size: .85rem; letter-spacing: .05em;
+}
+h1 { font-family: "LM Roman 17", var(--serif); font-size: 2rem; font-weight: normal; line-height: 1.2; text-wrap: balance; }
+.auteurs { margin-top: 14px; font-size: 1.12rem; }
+.auteurs .me { text-decoration: underline; }
+.affiliations { color: var(--muted); font-size: .92rem; }
+
+/* Boutons de liens */
+.liens { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 20px; }
+.liens a {
+  padding: 5px 14px; border: 1px solid var(--rule); border-radius: 4px;
+  font-family: var(--petit); font-size: .9rem; color: var(--text);
+}
+.liens a:hover { border-color: var(--link); color: var(--link); text-decoration: none; }
+
+/* Teaser */
+.teaser { margin: 28px 0 0; }
+.teaser img, .teaser video { display: block; width: 100%; height: auto; border-radius: 4px; }
+.teaser-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+.teaser-grid img { aspect-ratio: 1; object-fit: contain; background: #fff; border-radius: 0; }
+figcaption { margin-top: 8px; font-family: var(--petit); font-size: .86rem; color: var(--muted); text-align: center; }
+
+/* Texte */
+h2 { margin: 2em 0 .6em; padding-bottom: 6px; border-bottom: 1px solid var(--rule); font-size: 1.3rem; font-weight: normal; }
+p { text-align: justify; hyphens: auto; }
+p + p { margin-top: .6em; }
+
+/* Vidéo */
+.video { position: relative; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: var(--rule); }
+.video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.6rem; }
+  p { text-align: left; }
+  .teaser-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

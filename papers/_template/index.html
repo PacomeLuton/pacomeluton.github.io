@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+  MODÈLE DE PAGE DE PAPIER — ce dossier n'est pas publié.
+  GitHub Pages (Jekyll) ignore les dossiers dont le nom commence par « _ » :
+  papers/_template/ reste dans le dépôt mais n'est pas servi en ligne.
+
+  Pour créer la page d'un papier :
+    1. Copier ce fichier dans papers/<papier>/index.html (ex. papers/hpg25/index.html),
+       à côté des images du teaser.
+    2. Remplacer tous les « À REMPLIR » (chercher « À REMPLIR » dans le fichier).
+    3. Supprimer les liens ou blocs qui n'existent pas (code, DOI, vidéo...).
+    4. Ajouter le lien vers la page dans la liste des publications
+       (index.html et en.html), par ex. <a href="papers/hpg25/index.html">page</a>.
+    5. Supprimer ce commentaire.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À REMPLIR : titre du papier · Pacôme Luton</title>
+  <meta name="description" content="À REMPLIR : une phrase qui résume le papier.">
+  <link rel="stylesheet" href="../paper.css">
+</head>
+<body>
+  <nav class="bar">
+    <a href="../../en.html#papers">← Pacôme Luton</a>
+  </nav>
+
+  <article class="sheet">
+
+    <!-- ========== En-tête ========== -->
+    <header class="titre">
+      <div class="venue">À REMPLIR : HPG 2025 · Copenhagen</div>
+      <h1>À REMPLIR : titre du papier</h1>
+      <!-- Mettre class="me" sur son propre nom ; ajouter des liens vers les pages des co-auteurs si besoin. -->
+      <p class="auteurs"><span class="me">Pacôme Luton</span>, À REMPLIR : co-auteur</p>
+      <p class="affiliations">À REMPLIR : Inria, Univ. Grenoble Alpes, LJK</p>
+
+      <!-- Supprimer les liens qui n'existent pas. -->
+      <nav class="liens" aria-label="Links">
+        <a href="https://hal.science/hal-XXXXXXXX">HAL</a>
+        <a href="https://doi.org/10.XXXX/XXXXX">DOI</a>
+        <a href="https://github.com/PacomeLuton/XXXXX">Code</a>
+        <a href="https://hal.science/hal-XXXXXXXX/bibtex">BibTeX</a>
+        <a href="#video">Video</a>
+      </nav>
+    </header>
+
+    <!-- ========== Teaser ==========
+         Une seule image : <img src="teaser.jpg" ...> directement dans <figure class="teaser">.
+         Plusieurs images côte à côte : les mettre dans <div class="teaser-grid">.
+         Une vidéo en boucle : <video src="teaser.mp4" autoplay muted loop playsinline></video>. -->
+    <figure class="teaser">
+      <img src="teaser.jpg" alt="À REMPLIR : description de l'image">
+      <figcaption>À REMPLIR : légende du teaser (ou supprimer cette ligne).</figcaption>
+    </figure>
+
+    <main>
+      <!-- ========== Explication courte ========== -->
+      <section id="abstract">
+        <h2>Overview</h2>
+        <p>
+          À REMPLIR : quelques phrases pour expliquer le papier simplement :
+          le problème, l'idée principale, et ce que ça permet.
+        </p>
+      </section>
+
+      <!-- ========== Vidéo (supprimer toute la section et le lien « Video » s'il n'y en a pas) ==========
+           YouTube : https://www.youtube-nocookie.com/embed/ID_DE_LA_VIDEO
+           Fichier local : remplacer l'<iframe> par <video src="video.mp4" controls></video>. -->
+      <section id="video">
+        <h2>Video</h2>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/À_REMPLIR" title="À REMPLIR : titre de la vidéo"
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" loading="lazy"></iframe>
+        </div>
+      </section>
+    </main>
+
+  </article>
+</body>
+</html>

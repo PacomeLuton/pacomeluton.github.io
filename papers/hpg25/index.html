@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real-time rendering of animated meshless representations · Pacôme Luton</title>
+  <meta name="description" content="A data structure and rendering pipeline to animate meshless representations (SDFs, procedural density fields, 3D textures) in real time, by encasing them in a rigged tetrahedral mesh.">
+  <link rel="stylesheet" href="../paper.css">
+</head>
+<body>
+  <nav class="bar">
+    <a href="../../en.html#papers">← Pacôme Luton</a>
+  </nav>
+
+  <article class="sheet">
+
+    <header class="titre">
+      <div class="venue">HPG 2025 · Copenhagen</div>
+      <h1>Real-time rendering of animated meshless representations</h1>
+      <p class="auteurs"><span class="me">Pacôme Luton</span>, <a href="http://thibaulttricard.fr">Thibault Tricard</a></p>
+      <p class="affiliations">Inria, Univ. Grenoble Alpes, LJK</p>
+
+      <nav class="liens" aria-label="Links">
+        <a href="https://hal.science/hal-05095359/file/Real_time_rendering_of_animated_meshless_representation_HPG25-3.pdf">PDF</a>
+        <a href="https://hal.science/hal-05095359v1">HAL</a>
+        <a href="https://github.com/PacomeLuton/Real-time-rendering-of-animated-meshless-representations">Code</a>
+        <a href="https://hal.science/hal-05095359v1/bibtex">BibTeX</a>
+        <a href="#video">Video</a>
+      </nav>
+    </header>
+
+    <figure class="teaser">
+      <div class="teaser-grid">
+        <img src="teaserPause2.jpg" alt="Dinosaur made of colored cubes, at rest">
+        <img src="teaserDab2.jpg" alt="The same cube dinosaur, animated and deformed">
+        <img src="teasertet.jpg" alt="Tetrahedral mesh of the dinosaur and its skeleton">
+        <img src="teaserFBM.jpg" alt="Dinosaur with a plant-like surface, rendered with procedural noise">
+      </div>
+    </figure>
+
+    <main>
+      <section id="abstract">
+        <h2>Overview</h2>
+        <p>
+          Meshless representations, such as signed distance fields, procedural density fields
+          or 3D textures, describe a shape as a volume rather than as a surface of triangles.
+          They offer unlimited resolution or simple anti-aliasing, mipmapping and editing, and
+          recent work makes them fast enough for real-time rendering. Animating them, however,
+          is still tedious, which limits their use.
+        </p>
+        <p>
+          We encase the meshless shape in a coarse tetrahedral mesh, rigged like an ordinary
+          articulated character. At render time, the deformation of this cage is applied to the
+          whole volume using <em>interval shading</em>. The method fits into a classical
+          rasterization pipeline, so meshless shapes can be animated in real time with
+          existing animation software.
+        </p>
+      </section>
+
+      <section id="video">
+        <h2>Video</h2>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/6lKAvxV2mno" title="Real-time rendering of animated meshless representations: supplemental video"
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" loading="lazy"></iframe>
+        </div>
+      </section>
+    </main>
+
+  </article>
+</body>
+</html>
